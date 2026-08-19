@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shelf · Reading list</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header class="hero">
+        <p class="eyebrow">PERSONAL LIBRARY</p>
+        <h1>Your next<br /><em>great read.</em></h1>
+        <p class="intro">A quiet place for the books you want to remember.</p>
+      </header>
+
+      <section class="toolbar" aria-label="Reading-list controls">
+        <button class="filter is-active" data-filter="all">All <span id="all-count">0</span></button>
+        <button class="filter" data-filter="unread">To read</button>
+        <button class="filter" data-filter="read">Finished</button>
+      </section>
+
+      <section id="book-list" class="book-list" aria-live="polite"></section>
+    </main>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
